@@ -1,4 +1,3 @@
-<h2>Important Commands</h2>
 <h4>Creating a Python Virtual Environment</h4>
 <p>python3 -m venv venv</p>
 <h4>Activating a Virtual Environment</h4>
