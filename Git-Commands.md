@@ -1,4 +1,3 @@
-<h2>Git Commands</h2>
 <h4>Creating a branch</h4>
 <p>git checkout -b (branch name)</p>
 <h4>Pulling changes</h4>
